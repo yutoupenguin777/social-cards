@@ -1,0 +1,253 @@
+{
+ "brand": "caichong",
+ "date": "2026-12-24",
+ "errors": {},
+ "at": "2026-12-23T23:32:37.235Z",
+ "form": "festival",
+ "latest": "2026-12-20",
+ "asOf": "2026-12-23T23:31:41.363Z",
+ "plan": {
+  "form": "festival",
+  "festival": {
+   "key": "newyear",
+   "date": "2027-02-05",
+   "day": "除夕",
+   "lead": 45,
+   "title": "年菜用菜行情",
+   "kicker": "年菜行情",
+   "foot": "年菜用菜輪流看",
+   "tags": "#年菜 #年貨 #菜價 #菜蟲",
+   "items": [
+    {
+     "key": "changnian",
+     "name": "長年菜",
+     "crops": [
+      "芥菜-大芥菜",
+      "芥菜-小芥菜"
+     ],
+     "category": "蔬菜",
+     "lucky": "長壽"
+    },
+    {
+     "key": "caitou",
+     "name": "菜頭",
+     "crops": [
+      "蘿蔔-矸仔",
+      "蘿蔔-白玉蘿蔔",
+      "蘿蔔-梅花"
+     ],
+     "category": "蔬菜",
+     "lucky": "好彩頭"
+    },
+    {
+     "key": "cabbage",
+     "name": "高麗菜",
+     "crops": [
+      "甘藍-初秋",
+      "甘藍-改良種"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "napa",
+     "name": "大白菜",
+     "crops": [
+      "包心白-包白",
+      "包心白-包頭蓮"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "garlic",
+     "name": "蒜苗",
+     "crops": [
+      "大蒜-軟梗",
+      "大蒜-硬梗"
+     ],
+     "category": "蔬菜",
+     "lucky": "會算"
+    },
+    {
+     "key": "scallion",
+     "name": "青蔥",
+     "crops": [
+      "青蔥-北蔥",
+      "青蔥-粉蔥"
+     ],
+     "category": "蔬菜",
+     "lucky": "聰明"
+    },
+    {
+     "key": "celery",
+     "name": "芹菜",
+     "crops": [
+      "芹菜-白梗"
+     ],
+     "category": "蔬菜",
+     "lucky": "勤勞"
+    },
+    {
+     "key": "chive",
+     "name": "韭菜",
+     "crops": [
+      "韭菜-白頭",
+      "韭菜-青頭"
+     ],
+     "category": "蔬菜",
+     "lucky": "長長久久"
+    },
+    {
+     "key": "spinach",
+     "name": "菠菜",
+     "crops": [
+      "菠菜-角葉",
+      "菠菜-圓葉"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "broccoli",
+     "name": "青花菜",
+     "crops": [
+      "花椰菜-青梗"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "carrot",
+     "name": "胡蘿蔔",
+     "crops": [
+      "胡蘿蔔-清洗",
+      "胡蘿蔔-未洗"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "taro",
+     "name": "芋頭",
+     "crops": [
+      "芋-檳榔心芋"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "shiitake",
+     "name": "香菇",
+     "crops": [
+      "濕香菇"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "snappea",
+     "name": "甜豆",
+     "crops": [
+      "豌豆-甜豌豆"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "lotus",
+     "name": "蓮藕",
+     "crops": [
+      "蓮藕"
+     ],
+     "category": "蔬菜"
+    },
+    {
+     "key": "ponkan",
+     "name": "椪柑",
+     "crops": [
+      "椪柑"
+     ],
+     "category": "水果",
+     "lucky": "大吉大利"
+    },
+    {
+     "key": "orange",
+     "name": "柳橙",
+     "crops": [
+      "甜橙-柳橙"
+     ],
+     "category": "水果"
+    },
+    {
+     "key": "apple",
+     "name": "蘋果",
+     "crops": [
+      "蘋果-富士進口"
+     ],
+     "category": "水果",
+     "lucky": "平安"
+    },
+    {
+     "key": "pineapple",
+     "name": "鳳梨",
+     "crops": [
+      "鳳梨-金鑽鳳梨"
+     ],
+     "category": "水果",
+     "lucky": "旺來"
+    }
+   ]
+  },
+  "latest": "2026-12-20",
+  "rows": [
+   {
+    "name": "甜豆",
+    "category": "蔬菜",
+    "pct": -13,
+    "retail": {
+     "low": 83,
+     "high": 89
+    },
+    "date": "2026-12-20"
+   },
+   {
+    "name": "蓮藕",
+    "category": "蔬菜",
+    "pct": 2,
+    "retail": {
+     "low": 38,
+     "high": 41
+    },
+    "date": "2026-12-20"
+   },
+   {
+    "name": "香菇",
+    "category": "蔬菜",
+    "pct": 6,
+    "retail": {
+     "low": 109,
+     "high": 117
+    },
+    "date": "2026-12-20"
+   },
+   {
+    "name": "蒜苗",
+    "lucky": "會算",
+    "category": "蔬菜",
+    "pct": 40,
+    "retail": {
+     "low": 101,
+     "high": 108
+    },
+    "date": "2026-12-20"
+   },
+   {
+    "name": "鳳梨",
+    "lucky": "旺來",
+    "category": "水果",
+    "pct": 4,
+    "retail": {
+     "low": 20,
+     "high": 21
+    },
+    "date": "2026-12-20"
+   }
+  ],
+  "why": "發文時還沒有前一天（2026-12-23）的行情，最新交易日是 2026-12-20；距除夕 43 天"
+ },
+ "instagram": "18121861619608985",
+ "threads": "18118159079180474"
+}
