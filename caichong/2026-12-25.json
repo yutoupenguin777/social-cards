@@ -1,0 +1,74 @@
+{
+ "brand": "caichong",
+ "date": "2026-12-25",
+ "errors": {},
+ "at": "2026-12-24T23:34:56.905Z",
+ "form": "daily",
+ "latest": "2026-12-24",
+ "asOf": "2026-12-24T23:34:06.954Z",
+ "plan": {
+  "form": "daily",
+  "trade": "2026-12-24",
+  "prev": "2026-12-23",
+  "drops": [
+   {
+    "name": "甘薯",
+    "variety": "其他",
+    "price": 16.3,
+    "pct": -61,
+    "volume": 2360,
+    "retail": {
+     "low": 13,
+     "high": 14
+    }
+   },
+   {
+    "name": "其他菇類",
+    "price": 76.9,
+    "pct": -31,
+    "volume": 1214,
+    "retail": {
+     "low": 62,
+     "high": 67
+    }
+   },
+   {
+    "name": "甜椒",
+    "variety": "青椒",
+    "price": 28.3,
+    "pct": -28,
+    "volume": 9325,
+    "retail": {
+     "low": 23,
+     "high": 25
+    }
+   },
+   {
+    "name": "芹菜",
+    "variety": "芹菜管",
+    "price": 46.8,
+    "pct": -26,
+    "volume": 1009,
+    "retail": {
+     "low": 38,
+     "high": 41
+    }
+   },
+   {
+    "name": "小白菜",
+    "variety": "奶油白",
+    "price": 31.6,
+    "pct": -23,
+    "volume": 2233,
+    "retail": {
+     "low": 25,
+     "high": 27
+    }
+   }
+  ],
+  "latest": "2026-12-24",
+  "why": "前一天有行情，下跌 5 樣"
+ },
+ "instagram": "18404840008227345",
+ "threads": "18205574134387045"
+}
