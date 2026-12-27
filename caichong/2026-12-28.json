@@ -1,0 +1,73 @@
+{
+ "brand": "caichong",
+ "date": "2026-12-28",
+ "errors": {},
+ "at": "2026-12-27T23:32:59.479Z",
+ "form": "daily",
+ "latest": "2026-12-27",
+ "asOf": "2026-12-27T23:31:54.075Z",
+ "plan": {
+  "form": "daily",
+  "trade": "2026-12-27",
+  "prev": "2026-12-26",
+  "drops": [
+   {
+    "name": "冬瓜",
+    "variety": "白皮",
+    "price": 9.6,
+    "pct": -26,
+    "volume": 7575,
+    "retail": {
+     "low": 8,
+     "high": 8
+    }
+   },
+   {
+    "name": "紅鳳菜",
+    "price": 41,
+    "pct": -22,
+    "volume": 1997,
+    "retail": {
+     "low": 33,
+     "high": 36
+    }
+   },
+   {
+    "name": "濕香菇",
+    "price": 123.4,
+    "pct": -18,
+    "volume": 2655,
+    "retail": {
+     "low": 100,
+     "high": 107
+    }
+   },
+   {
+    "name": "青蔥",
+    "variety": "粉蔥",
+    "price": 56.4,
+    "pct": -15,
+    "volume": 11524,
+    "retail": {
+     "low": 44,
+     "high": 47
+    }
+   },
+   {
+    "name": "花胡瓜",
+    "price": 70.1,
+    "pct": -14,
+    "volume": 18793,
+    "retail": {
+     "low": 57,
+     "high": 61
+    }
+   }
+  ],
+  "latest": "2026-12-27",
+  "why": "前一天有行情，下跌 5 樣"
+ },
+ "look": "market",
+ "instagram": "18363306391169948",
+ "threads": "18125700439767033"
+}
