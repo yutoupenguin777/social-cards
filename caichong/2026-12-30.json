@@ -1,0 +1,74 @@
+{
+ "brand": "caichong",
+ "date": "2026-12-30",
+ "errors": {},
+ "at": "2026-12-29T23:33:08.857Z",
+ "form": "daily",
+ "latest": "2026-12-29",
+ "asOf": "2026-12-29T23:32:02.767Z",
+ "plan": {
+  "form": "daily",
+  "trade": "2026-12-29",
+  "prev": "2026-12-27",
+  "drops": [
+   {
+    "name": "雪里紅",
+    "price": 14.4,
+    "pct": -56,
+    "volume": 1840,
+    "retail": {
+     "low": 12,
+     "high": 13
+    }
+   },
+   {
+    "name": "洋蔥",
+    "variety": "本產",
+    "price": 13.4,
+    "pct": -29,
+    "volume": 2196,
+    "retail": {
+     "low": 10,
+     "high": 11
+    }
+   },
+   {
+    "name": "萵苣菜",
+    "variety": "蘿美",
+    "price": 59,
+    "pct": -27,
+    "volume": 2469,
+    "retail": {
+     "low": 46,
+     "high": 50
+    }
+   },
+   {
+    "name": "大蒜",
+    "variety": "蒜仁",
+    "price": 80.3,
+    "pct": -23,
+    "volume": 2333,
+    "retail": {
+     "low": 65,
+     "high": 70
+    }
+   },
+   {
+    "name": "球莖甘藍",
+    "price": 20.9,
+    "pct": -22,
+    "volume": 4819,
+    "retail": {
+     "low": 17,
+     "high": 18
+    }
+   }
+  ],
+  "latest": "2026-12-29",
+  "why": "前一天有行情，下跌 5 樣"
+ },
+ "look": "market",
+ "instagram": "18007257462042180",
+ "threads": "17928329916221686"
+}
