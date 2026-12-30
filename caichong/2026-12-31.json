@@ -1,0 +1,76 @@
+{
+ "brand": "caichong",
+ "date": "2026-12-31",
+ "errors": {},
+ "at": "2026-12-30T23:33:04.733Z",
+ "form": "daily",
+ "latest": "2026-12-30",
+ "asOf": "2026-12-30T23:31:52.831Z",
+ "plan": {
+  "form": "daily",
+  "trade": "2026-12-30",
+  "prev": "2026-12-29",
+  "drops": [
+   {
+    "name": "油菜",
+    "variety": "小松菜",
+    "price": 30.5,
+    "pct": -35,
+    "volume": 1990,
+    "retail": {
+     "low": 24,
+     "high": 26
+    }
+   },
+   {
+    "name": "小白菜",
+    "variety": "奶油白",
+    "price": 21.2,
+    "pct": -27,
+    "volume": 3703,
+    "retail": {
+     "low": 17,
+     "high": 18
+    }
+   },
+   {
+    "name": "萵苣菜",
+    "variety": "本島尖葉",
+    "price": 29.9,
+    "pct": -27,
+    "volume": 2425,
+    "retail": {
+     "low": 23,
+     "high": 25
+    }
+   },
+   {
+    "name": "萵苣菜",
+    "variety": "油麥菜",
+    "price": 27.2,
+    "pct": -26,
+    "volume": 17542,
+    "retail": {
+     "low": 21,
+     "high": 23
+    }
+   },
+   {
+    "name": "大心菜",
+    "variety": "帶葉",
+    "price": 34.3,
+    "pct": -24,
+    "volume": 3400,
+    "retail": {
+     "low": 27,
+     "high": 29
+    }
+   }
+  ],
+  "latest": "2026-12-30",
+  "why": "前一天有行情，下跌 5 樣"
+ },
+ "look": "pages",
+ "instagram": "18120432536521707",
+ "threads": "18158301319579106"
+}
