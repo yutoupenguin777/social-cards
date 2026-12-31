@@ -1,14 +1,13 @@
 {
  "brand": "wenbang",
  "date": "rank-2026-12-31",
- "errors": {
-  "instagram": "graph.facebook.com/v23.0/17841452907534941/media_publish → 400 Media ID is not available"
- },
- "at": "2026-12-31T12:01:51.968Z",
+ "errors": {},
+ "at": "2026-12-31T13:53:14.268Z",
  "threads": "17975531499207984",
  "threadsChain": [
   "17975531499207984",
   "17928978294223264",
   "18479713225141454"
- ]
+ ],
+ "instagram": "17960756463038875"
 }
