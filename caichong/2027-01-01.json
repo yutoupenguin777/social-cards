@@ -1,0 +1,76 @@
+{
+ "brand": "caichong",
+ "date": "2027-01-01",
+ "errors": {},
+ "at": "2026-12-31T23:32:46.502Z",
+ "form": "daily",
+ "latest": "2026-12-31",
+ "asOf": "2026-12-31T23:31:53.584Z",
+ "plan": {
+  "form": "daily",
+  "trade": "2026-12-31",
+  "prev": "2026-12-30",
+  "drops": [
+   {
+    "name": "菜豆",
+    "variety": "青色",
+    "price": 59.3,
+    "pct": -32,
+    "volume": 1231,
+    "retail": {
+     "low": 48,
+     "high": 52
+    }
+   },
+   {
+    "name": "甘藍",
+    "variety": "改良種",
+    "price": 22.9,
+    "pct": -28,
+    "volume": 3980,
+    "retail": {
+     "low": 19,
+     "high": 20
+    }
+   },
+   {
+    "name": "玉米",
+    "variety": "其他",
+    "price": 33.7,
+    "pct": -19,
+    "volume": 9260,
+    "retail": {
+     "low": 27,
+     "high": 29
+    }
+   },
+   {
+    "name": "甘藍",
+    "variety": "改良尖",
+    "price": 27.6,
+    "pct": -18,
+    "volume": 28776,
+    "retail": {
+     "low": 22,
+     "high": 24
+    }
+   },
+   {
+    "name": "甘藍",
+    "variety": "初秋",
+    "price": 31,
+    "pct": -12,
+    "volume": 124963,
+    "retail": {
+     "low": 25,
+     "high": 27
+    }
+   }
+  ],
+  "latest": "2026-12-31",
+  "why": "前一天有行情，下跌 5 樣"
+ },
+ "look": "now",
+ "instagram": "18096236108259666",
+ "threads": "18141382030671202"
+}
