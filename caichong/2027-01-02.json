@@ -1,0 +1,74 @@
+{
+ "brand": "caichong",
+ "date": "2027-01-02",
+ "errors": {},
+ "at": "2027-01-01T23:33:05.375Z",
+ "form": "daily",
+ "latest": "2027-01-01",
+ "asOf": "2027-01-01T23:31:51.418Z",
+ "plan": {
+  "form": "daily",
+  "trade": "2027-01-01",
+  "prev": "2026-12-31",
+  "drops": [
+   {
+    "name": "萵苣菜",
+    "variety": "蘿美",
+    "price": 48,
+    "pct": -35,
+    "volume": 4712,
+    "retail": {
+     "low": 37,
+     "high": 40
+    }
+   },
+   {
+    "name": "芫荽",
+    "price": 44.8,
+    "pct": -32,
+    "volume": 3418,
+    "retail": {
+     "low": 36,
+     "high": 39
+    }
+   },
+   {
+    "name": "青蔥",
+    "variety": "粉蔥",
+    "price": 53.2,
+    "pct": -15,
+    "volume": 12991,
+    "retail": {
+     "low": 41,
+     "high": 45
+    }
+   },
+   {
+    "name": "隼人瓜",
+    "price": 14.8,
+    "pct": -15,
+    "volume": 1938,
+    "retail": {
+     "low": 12,
+     "high": 13
+    }
+   },
+   {
+    "name": "甜椒",
+    "variety": "彩色種 紅色",
+    "price": 71.9,
+    "pct": -15,
+    "volume": 3757,
+    "retail": {
+     "low": 58,
+     "high": 63
+    }
+   }
+  ],
+  "latest": "2027-01-01",
+  "why": "前一天有行情，下跌 5 樣"
+ },
+ "look": "market",
+ "instagram": "18127353208945812",
+ "threads": "18185376088386672"
+}
