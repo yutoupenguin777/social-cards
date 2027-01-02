@@ -2,7 +2,9 @@
  "brand": "rally",
  "date": "2027-01-02",
  "item": "pick",
- "errors": {},
+ "errors": {
+  "threads": "發送中（沒有收到結果）"
+ },
  "at": "2027-01-02T10:02:20.738Z",
  "instagram": "18653919802030366"
 }
